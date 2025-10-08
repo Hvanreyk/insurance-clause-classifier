@@ -1,0 +1,25 @@
+
+labels:
+  - Definitions
+  - InsuringAgreement
+  - Coverage
+  - AdditionalBenefits
+  - Limits
+  - Sublimits
+  - Deductible_Excess
+  - GeneralExclusions
+  - SpecificExclusions
+  - Conditions
+  - Endorsements
+  - Claims
+
+sublabels:
+  SpecificExclusions:
+    - Asbestos
+    - Cyber
+    - Pollution
+    - War
+    - Sanctions
+    - Contamination
+    - WearAndTear
+    - Fraud

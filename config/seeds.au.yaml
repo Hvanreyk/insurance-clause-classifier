@@ -1,0 +1,30 @@
+
+allowed_domains:
+  - qbe.com
+  - allianz.com.au
+  - zurich.com.au
+  - nrma.com.au
+  - cgu.com.au
+  - chubb.com
+  - aig.com
+  - hollard.com.au
+
+include_url_patterns:
+  - "PDS"
+  - "product-disclosure"
+  - "policy-wording"
+  - "policy-.*\.pdf$"
+  - "product.*\.pdf$"
+
+deny_url_patterns:
+  - "\.zip$"
+  - "financial-services-guide"
+  - "target-market-determination"
+
+seeds:
+  - "https://www.qbe.com/au/about/product-disclosure-statements"
+  - "https://www.allianz.com.au/policies"
+
+rate_limit:
+  requests_per_minute: 30
+user_agent: "clause-classifier-pds-bot/0.1 (+contact@example.com)"
